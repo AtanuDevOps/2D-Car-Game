@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="title-screen" id="titleScreen">
+            <h1>2D Car Racing Game</h1>
+            <div class="player-setup">
+                <div class="player-count">
+                    <label for="playerCount">Number of Players (2-5):</label>
+                    <input type="number" id="playerCount" min="2" max="5" value="4">
+                </div>
+                <button id="startGame">Start Race!</button>
+            </div>
+        </div>
+        
+        <div class="game-screen" id="gameScreen" style="display: none;">
+            <div class="game-info">
+                <div id="countdown"></div>
+                <div id="positions"></div>
+            </div>
+            <canvas id="gameCanvas"></canvas>
+            <div class="controls-info">
+                <div class="player-controls" id="playerControls"></div>
+            </div>
+        </div>
+        
+        <div class="winner-screen" id="winnerScreen" style="display: none;">
+            <h2>Winner!</h2>
+            <div id="winnerName"></div>
+            <div class="trophy">🏆</div>
+            <button id="playAgain">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

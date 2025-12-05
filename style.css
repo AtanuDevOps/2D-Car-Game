@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.title-screen, .winner-screen {
+    padding: 2rem;
+    background-color: #333;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #ffcc00;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.player-setup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.player-count {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+input[type="number"] {
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 60px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    background-color: #ffcc00;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background-color: #ffd633;
+    transform: scale(1.05);
+}
+
+.game-screen {
+    position: relative;
+}
+
+#gameCanvas {
+    background-color: #444;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    margin: 1rem 0;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.controls-info {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.player-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.player-control {
+    background-color: #333;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.winner-screen h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffcc00;
+}
+
+#winnerName {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.trophy {
+    font-size: 5rem;
+    margin: 1.5rem 0;
+    animation: trophy-shine 2s infinite alternate;
+}
+
+@keyframes trophy-shine {
+    from {
+        text-shadow: 0 0 10px gold, 0 0 20px gold;
+        transform: scale(1);
+    }
+    to {
+        text-shadow: 0 0 20px gold, 0 0 30px gold, 0 0 40px gold;
+        transform: scale(1.1);
+    }
+}
+
+#positions {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 0.5rem;
+    border-radius: 5px;
+    text-align: left;
+}
+
+#countdown {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffcc00;
+}
